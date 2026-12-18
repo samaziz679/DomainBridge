@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "console",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["exec", "--prefix", "apps/DomainBridge.Console", "--", "vite", "apps/DomainBridge.Console", "--port", "5173", "--strictPort"],
+      "port": 5173
+    },
+    {
+      "name": "api",
+      "runtimeExecutable": "dotnet",
+      "runtimeArgs": ["run", "--project", "src/DomainBridge.Api", "--", "--environment", "Development", "--urls", "http://localhost:5080"],
+      "port": 5080
+    }
+  ]
+}
